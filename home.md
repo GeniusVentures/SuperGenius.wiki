@@ -12,7 +12,7 @@ To begin processing a request is made to the channel for any open processing req
 
 If there are no slots open, the processing node grabs the block-lattice branch (database records) of their synced database records which have block data of request to process.
 
-The node grabs the UUID from db record and then opens up a proccessing-<UUID> channel and publishes the UUID to the main channel.
+The node grabs the UUID from db record and then opens up a processing-<UUID> channel and publishes the UUID to the main channel.
 
 The channel publish/subscribe system uses ipfs-pubsub with communication protocol using gRPC.
 
