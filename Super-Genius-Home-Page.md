@@ -1,4 +1,4 @@
-# Home Page for SuperGenius
+# Home Page for SuperGenius fast DAG private blockchain
 
 Link to GRPC implemenation for SuperGenius Wallet.
 
